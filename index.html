@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CLINICA EMA 
+        Agenda de Turnos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Agendá tu turno</h1>
+    </header>
+
+    <main>
+        <form id="turnoForm">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" required>
+
+            <label for="fecha">Fecha del turno:</label>
+            <input type="date" id="fecha" required>
+
+            <label for="hora">Hora del turno:</label>
+            <input type="time" id="hora" required>
+
+            <button type="submit">Agendar Turno</button>
+        </form>
+
+        <section>
+            <h2>Turnos agendados</h2>
+            <ul id="listaTurnos"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
